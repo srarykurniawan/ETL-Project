@@ -1,0 +1,26 @@
+2025-12-16 11:41:57,012 - INFO - ETL Job Started (CNN News)
+2025-12-16 11:41:57 - INFO - ETL Job Started (CNN News)
+2025-12-16 11:41:59,281 - INFO - Extracted 100 records from API CNN News
+2025-12-16 11:41:59 - INFO - Extracted 100 records from API CNN News
+2025-12-16 11:41:59,283 - INFO - Data cleansing complete
+2025-12-16 11:41:59 - INFO - Data cleansing complete
+2025-12-16 11:41:59,286 - INFO - Data transformation complete
+2025-12-16 11:41:59 - INFO - Data transformation complete
+2025-12-16 11:41:59,286 - INFO - Loaded 99 records into stg_news
+2025-12-16 11:41:59 - INFO - Loaded 99 records into stg_news
+2025-12-16 11:41:59,286 - INFO - ETL Job Finished Successfully
+2025-12-16 11:41:59 - INFO - ETL Job Finished Successfully
+2025-12-16 11:42:31,467 - INFO - TEST LOGGING
+2025-12-16 11:42:31 - INFO - TEST LOGGING
+2025-12-16 11:42:36,588 - INFO - ETL Job Started (CNN News)
+2025-12-16 11:42:36 - INFO - ETL Job Started (CNN News)
+2025-12-16 11:42:37,905 - INFO - Extracted 100 records from API CNN News
+2025-12-16 11:42:37 - INFO - Extracted 100 records from API CNN News
+2025-12-16 11:42:37,906 - INFO - Data cleansing complete
+2025-12-16 11:42:37 - INFO - Data cleansing complete
+2025-12-16 11:42:37,907 - INFO - Data transformation complete
+2025-12-16 11:42:37 - INFO - Data transformation complete
+2025-12-16 11:42:37,907 - INFO - Loaded 99 records into stg_news
+2025-12-16 11:42:37 - INFO - Loaded 99 records into stg_news
+2025-12-16 11:42:37,907 - INFO - ETL Job Finished Successfully
+2025-12-16 11:42:37 - INFO - ETL Job Finished Successfully
